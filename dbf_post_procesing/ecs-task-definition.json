@@ -1,0 +1,17 @@
+
+{
+  "family": "dbf-pipeline",
+  "networkMode": "awsvpc",
+  "containerDefinitions": [
+    {
+      "name": "dbf-pipeline",
+      "image": "dbf-pipeline:latest",
+      "essential": true,
+      "memory": 4096,
+      "cpu": 2048
+    }
+  ],
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "2048",
+  "memory": "4096"
+}
